@@ -1,0 +1,10 @@
+{
+  "dps_meter.config.title": "DPS Meter Settings",
+  "dps_meter.position.title": "DPS Meter — Position & Scale",
+  "dps_meter.menu.position": "Position & Scale Editor",
+  "dps_meter.menu.settings": "General Settings",
+  "dps_meter.config.x": "X Offset (px)",
+  "dps_meter.config.y": "Y Offset (px)",
+  "dps_meter.config.scale": "Scale",
+  "key.dps_meter.open_menu": "Open DPS Meter Menu"
+}

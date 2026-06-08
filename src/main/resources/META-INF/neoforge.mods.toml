@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+    modId = "dps_meter"
+    version = "1.0.0"
+    displayName = "DPS Meter"
+    logoFile = "icon.png"
+    description = "Tracks damage from invisible armor stand damage indicators and displays DPS on your HUD."
+
+[[mixins]]
+    config = "dps_meter.mixins.json"
+
+[[dependencies.dps_meter]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "[21.1,)"
+    ordering = "NONE"
+    side = "CLIENT"
+
+[[dependencies.dps_meter]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "[1.21.1,1.22)"
+    ordering = "NONE"
+    side = "CLIENT"

@@ -1,0 +1,40 @@
+plugins {
+    id 'net.neoforged.moddev' version '1.0.21'
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+    archivesName = project.archives_base_name
+}
+
+neoForge {
+    version = project.neoforge_version
+
+    mods {
+        dps_meter {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 21
+}
+
+java {
+    withSourcesJar()
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+tasks.register('deployMod', Copy) {
+    dependsOn build
+    def modsDir = file("C:/Users/sacdj/AppData/Roaming/ModrinthApp/profiles/NeoForge 1.21.1 test/mods")
+    from(tasks.jar.archiveFile)
+    into(modsDir)
+    doFirst {
+        modsDir.eachFileMatch(~/dps-meter.*\.jar/) { it.delete() }
+    }
+}
