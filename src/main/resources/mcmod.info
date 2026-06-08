@@ -1,0 +1,11 @@
+[{
+  "modid": "dps_meter",
+  "name": "DPS Meter",
+  "description": "Tracks damage from invisible armor-stand damage indicators and displays DPS on your HUD.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "authorList": [],
+  "credits": "",
+  "logoFile": "icon.png"
+}]
