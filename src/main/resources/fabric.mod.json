@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "dps_meter",
+  "version": "${version}",
+  "name": "DPS Meter",
+  "description": "Tracks damage from invisible armor stand damage indicators and displays DPS on your HUD.",
+  "icon": "icon.png",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.dpsmeter.DpsMeter"
+    ],
+    "modmenu": [
+      "com.example.dpsmeter.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "dps_meter.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
