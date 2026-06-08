@@ -1,0 +1,19 @@
+{
+  "dps_meter.config.title": "DPS Meter Settings",
+  "dps_meter.position.title": "DPS Meter — Position & Scale",
+  "dps_meter.config.position_hint": "Position, anchor, and scale are set in the Position Editor (main menu).",
+  "dps_meter.menu.position": "Position & Scale Editor",
+  "dps_meter.menu.settings": "General Settings",
+  "dps_meter.config.category.display": "Display",
+  "dps_meter.config.anchor": "Anchor Point",
+  "dps_meter.config.anchor.tooltip": "Which corner/edge of the screen the X and Y offsets are measured from.",
+  "dps_meter.config.x": "X Offset (px)",
+  "dps_meter.config.x.tooltip": "LEFT/RIGHT anchors: distance inward from that edge. CENTER anchors: offset left(-) or right(+) of center.",
+  "dps_meter.config.y": "Y Offset (px)",
+  "dps_meter.config.y.tooltip": "TOP/BOTTOM anchors: distance inward from that edge. CENTER anchors: offset up(-) or down(+) of center.",
+  "dps_meter.config.scale": "Scale",
+  "dps_meter.config.window": "Time Window (seconds)",
+  "dps_meter.config.window.tooltip": "How many seconds of damage history to average for the DPS value.",
+  "dps_meter.config.team_damage": "Team Damage Mode",
+  "dps_meter.config.team_damage.tooltip": "ON = count all damage indicators in the world. OFF = only count hits within 8 blocks of you (your own attacks)."
+}
